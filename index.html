@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Alsugair — Cybersecurity Engineer</title>
+<meta name="claude:search" content="Personal profile of a cybersecurity engineer working across digital forensics, incident response, security operations and detection engineering. Visitors scroll through animated step-by-step explainers of security projects, a bootcamp phase track, hands-on work, skills and contact links. Deep green page over a moving network of hosts and packets. Resume website, cybersecurity CV page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#00332c;--pan:#004237;--pan2:#00392f;--line:#14604f;--ink:#eef6f2;--mut:#a9c6bc;--lime:#e6f5c8;--coral:#ff6f59;--mint:#7fcfae}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.4vw,46px)}
+.w{max-width:1240px;margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+section{padding-block:clamp(56px,8vw,100px);position:relative}
+.lead{color:var(--mut);max-width:64ch;margin:12px 0 0}
+a{color:inherit}:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+html{scroll-behavior:smooth;scroll-padding-top:72px}.scroll{overflow-x:auto}.scroll a{flex:none}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.chips span{background:var(--pan2);border:1px solid var(--line);border-radius:7px;padding:2px 10px;font-size:14px;color:var(--lime)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(0,51,44,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:20px;min-height:60px}
+nav b{font-family:"Inter Tight",sans-serif;font-size:17px;white-space:nowrap}
+nav b i{font-style:normal;color:var(--lime)}
+nav .scroll{display:flex;gap:2px;margin-inline-start:auto;scrollbar-width:none}
+nav .scroll a{text-decoration:none;padding:9px 12px;border-radius:8px;font-size:14.5px;color:var(--mut)}
+nav .scroll a:hover{color:var(--ink);background:var(--pan)}
+@media(max-width:900px){nav{position:static}nav .w{flex-wrap:wrap;padding-block:8px;gap:2px}nav .scroll{margin-inline-start:0;width:100%}}
+</style>
+<nav><div class="w">
+  <b>Mohammed <i>Alsugair</i></b>
+  <div class="scroll">
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#hands-on">Hands-on work</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</div></nav>
+
+<style>
+.hero{padding-block:clamp(56px,10vw,128px) clamp(48px,7vw,88px)}
+.hero h1{font-size:clamp(44px,7.4vw,92px);line-height:.98;max-width:12ch}
+.hero .role{font-size:clamp(19px,2.2vw,24px);color:var(--lime);margin-top:20px;font-weight:500}
+.hero p{color:var(--mut);max-width:60ch;font-size:17.5px;margin:18px 0 0}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none}
+.btn.p{background:var(--lime);color:#00332c}.btn.o{border:1.5px solid var(--line);background:rgba(0,66,55,.6)}
+.btn.o:hover{border-color:var(--mint)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(40px,6vw,72px);border-top:1px solid var(--line)}
+.facts div{padding:18px 18px 0 0}
+.facts strong{display:block;font:700 clamp(32px,4vw,48px)/1 "Inter Tight",sans-serif;color:var(--lime)}
+.facts span{color:var(--mut);font-size:15px}
+@media(max-width:700px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="hero"><div class="w">
+  <h1>Mohammed Saud Alsugair</h1>
+  <div class="role">Cybersecurity Engineer · DFIR · Security Operations</div>
+  <p>Cybersecurity engineer and NEOM Scholar based in Riyadh, working across digital forensics, incident response, detection engineering and threat intelligence. I completed Tuwaiq Academy’s 12-phase Advanced Cybercrime and Digital Forensics Bootcamp, triaged live alerts during a SOC, GRC and OT security rotation at NEOM, and build AI-assisted security tools that run on my own hardware.</p>
+  <div class="cta">
+    <a class="btn p" href="mailto:mohammdalsugir@gmail.com">mohammdalsugir@gmail.com</a>
+    <a class="btn o" href="https://www.linkedin.com/in/mohammed-alsugair-b64a97333">LinkedIn</a>
+    <a class="btn o" href="https://github.com/m7md6015">GitHub</a>
+  </div>
+  <div class="facts">
+    <div><strong>54</strong><span>custom Wazuh rules across 16 use cases</span></div>
+    <div><strong>20+</strong><span>security alerts triaged at NEOM</span></div>
+    <div><strong>12</strong><span>bootcamp phases at Tuwaiq Academy</span></div>
+    <div><strong>4</strong><span>security tools and labs built</span></div>
+  </div>
+</div></header>
+
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(36px,5vw,56px);border-top:1px solid var(--line)}
+.proj:nth-of-type(even) .mx{order:-1}
+.proj .meta{color:var(--mint);font-weight:700;font-size:14.5px}
+.proj h3{font-size:clamp(26px,3.2vw,36px);margin:8px 0 12px}
+.proj p{color:var(--mut);margin:0}
+.proj ul{margin:14px 0 0;padding-inline-start:18px}.proj li{margin-bottom:7px}
+.proj .gh{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;color:var(--lime);font-weight:700}
+.mx{margin:0;background:rgba(0,48,41,.92);border:1px solid var(--line);border-radius:16px;padding:clamp(12px,2vw,18px)}
+.mx svg{display:block;width:100%;height:auto}
+.mx svg text{font-family:Inter,sans-serif;fill:var(--ink)}
+.mx [data-s]{opacity:.13;transition:opacity .5s}
+.mx [data-s].on{opacity:1}
+.mx .cur{filter:drop-shadow(0 0 7px rgba(230,245,200,.45))}
+.mx .pk{opacity:0}
+.bar{display:flex;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.pp{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--pan);color:var(--lime);font:700 15px Inter;cursor:pointer}
+.dots{display:flex;gap:2px}
+.dots button{width:30px;height:44px;border:0;background:none;cursor:pointer;padding:0;display:grid;place-items:center}
+.dots button::after{content:"";width:18px;height:5px;border-radius:3px;background:var(--line)}
+.dots button[aria-current=true]::after{background:var(--lime)}
+.cap{list-style:none;margin:0;padding:0;flex:1 1 220px;font-size:15px;color:var(--ink);min-height:3.2em}
+.cap b{color:var(--lime);font-weight:700}
+@media(max-width:900px){.proj{grid-template-columns:minmax(0,1fr)}.proj:nth-of-type(even) .mx{order:0}}
+</style>
+<section id="projects"><div class="w">
+  <h2>Projects, shown working</h2>
+  <p class="lead">Each diagram plays the project step by step. Pause it or tap a step to read at your own pace.</p>
+
+  <article class="proj">
+    <div>
+      <div class="meta">Home lab · Nov 2026 · Tuwaiq final challenge</div>
+      <h3>Court SOC: Wazuh detection engineering for the judicial sector</h3>
+      <p>A full attack-to-alert lab built around a court’s systems, presented as a live attack-and-detection demo.</p>
+      <ul>
+        <li>16 detection use cases and 54 custom Wazuh rules mapped to MITRE ATT&amp;CK: brute force, password spraying, privilege escalation, case-file tampering, USB exfiltration, ransomware, web attacks and web shells.</li>
+        <li>A custom decoder and CDB allow-lists to cut false positives, plus an e-Court portal (Flask behind nginx) that generates realistic logs.</li>
+        <li>Four VMs: Wazuh manager, Windows agent with Sysmon, Ubuntu agent with auditd and FIM, and a Kali attacker, with repeatable attack tests.</li>
+      </ul>
+      <div class="chips"><span>Wazuh</span><span>Sysmon</span><span>auditd</span><span>FIM</span><span>Flask</span><span>nginx</span><span>MITRE ATT&amp;CK</span></div>
+      <a class="gh" href="https://github.com/m7md6015/court-soc-wazuh">View on GitHub</a>
+    </div>
+    <figure class="mx" data-n="5" aria-label="Animated walkthrough of the Court SOC lab">
+      <svg viewBox="0 0 560 290" role="img">
+        <defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7fcfae"/></marker></defs>
+        <g data-s="0"><rect x="16" y="116" width="120" height="62" rx="10" fill="#4a1f1a" stroke="#ff6f59"/><text x="76" y="142" text-anchor="middle" font-weight="700" font-size="14" style="fill:#ffb3a6">Kali Linux</text><text x="76" y="161" text-anchor="middle" font-size="11.5" style="fill:#ffb3a6">attacker VM</text></g>
+        <g data-s="0"><rect x="206" y="36" width="140" height="62" rx="10" fill="#0b5c4f" stroke="#7fcfae"/><text x="276" y="61" text-anchor="middle" font-weight="700" font-size="13.5">Ubuntu agent</text><text x="276" y="80" text-anchor="middle" font-size="11" style="fill:#bfe3d3">e-Court · auditd · FIM</text></g>
+        <g data-s="0"><rect x="206" y="198" width="140" height="62" rx="10" fill="#0b5c4f" stroke="#7fcfae"/><text x="276" y="223" text-anchor="middle" font-weight="700" font-size="13.5">Windows agent</text><text x="276" y="242" text-anchor="middle" font-size="11" style="fill:#bfe3d3">Sysmon</text></g>
+        <g data-s="0"><rect x="396" y="40" width="148" height="140" rx="12" fill="#e6f5c8"/><text x="470" y="66" text-anchor="middle" font-weight="700" font-size="15" style="fill:#00332c">Wazuh manager</text></g>
+        <g data-s="2"><rect x="408" y="80" width="124" height="26" rx="6" fill="#00463c"/><text x="470" y="98" text-anchor="middle" font-size="11.5">custom decoder</text></g>
+        <g data-s="2"><rect x="408" y="112" width="124" height="26" rx="6" fill="#00463c"/><text x="470" y="130" text-anchor="middle" font-size="11.5">54 custom rules</text></g>
+        <g data-s="3"><rect x="408" y="144" width="124" height="26" rx="6" fill="#00463c"/><text x="470" y="162" text-anchor="middle" font-size="11.5">CDB allow-list</text></g>
+        <g data-s="4"><rect x="396" y="206" width="148" height="66" rx="12" fill="#4a1f1a" stroke="#ff6f59"/><text x="470" y="232" text-anchor="middle" font-weight="700" font-size="13.5" style="fill:#ffb3a6">Alert raised</text><text x="470" y="252" text-anchor="middle" font-size="11.5" style="fill:#ffb3a6">Brute force · T1110</text></g>
+        <path id="cs-a" data-s="0" d="M136 140 C172 130 174 74 206 67" fill="none" stroke="#ff6f59" stroke-width="2" stroke-dasharray="5 4"/>
+        <text data-s="0" x="96" y="96" font-size="11" style="fill:#ffb3a6">brute force on login</text>
+        <path id="cs-b" data-s="1" d="M346 67 C372 67 372 92 396 96" fill="none" stroke="#7fcfae" stroke-width="2" marker-end="url(#m1)"/>
+        <path id="cs-c" data-s="1" d="M346 229 C376 229 372 168 396 158" fill="none" stroke="#7fcfae" stroke-width="2" marker-end="url(#m1)"/>
+        <path id="cs-d" data-s="4" d="M470 180 V204" fill="none" stroke="#ff6f59" stroke-width="2"/>
+        <circle class="pk" data-p="cs-a" data-k="0" r="6" fill="#ff6f59"/>
+        <circle class="pk" data-p="cs-b" data-k="1" r="5" fill="#e6f5c8"/>
+        <circle class="pk" data-p="cs-c" data-k="1" r="5" fill="#e6f5c8"/>
+        <circle class="pk" data-p="cs-d" data-k="4" r="5" fill="#ff6f59"/>
+      </svg>
+      <div class="bar">
+        <button class="pp" type="button" aria-label="Pause">❚❚</button>
+        <div class="dots"></div>
+        <ol class="cap">
+          <li>Kali launches an attack: a brute force against the e-Court portal login.</li>
+          <li>The Ubuntu agent (auditd, FIM) and the Windows agent (Sysmon) ship their logs to the manager.</li>
+          <li>The custom decoder parses the log and one of the 54 custom rules matches it.</li>
+          <li>CDB allow-lists drop known-good activity, so analysts don’t chase false positives.</li>
+          <li>An alert is raised and mapped to MITRE ATT&amp;CK, ready for triage.</li>
+        </ol>
+      </div>
+    </figure>
+  </article>
+
+  <article class="proj">
+    <div>
+      <div class="meta">Graduation project · Tuwaiq Academy · Dec 2026</div>
+      <h3>Ramthan: OSINT investigation platform</h3>
+      <p>An Arabic-first OSINT platform that turns one identifier into a linked, evidenced profile.</p>
+      <ul>
+        <li>Starts from an email, username or phone number, queries many open sources and breach data, and links the results into one profile with a timeline and an Arabic report.</li>
+        <li>Scores every account link with a confidence level and its evidence, follows new leads automatically up to two hops, and uses a local LLM (Ollama) to verify account ownership.</li>
+      </ul>
+      <div class="chips"><span>Python</span><span>httpx</span><span>Playwright</span><span>maigret</span><span>holehe</span><span>GHunt</span><span>SearXNG</span><span>Docker</span><span>Ollama</span><span>JavaScript</span></div>
+      <a class="gh" href="https://github.com/m7md6015/ramthan">View on GitHub</a>
+    </div>
+    <figure class="mx" data-n="5" aria-label="Animated walkthrough of the Ramthan platform">
+      <svg viewBox="0 0 560 290" role="img">
+        <g fill="none" stroke="#14604f"><circle cx="170" cy="150" r="42"/><circle cx="170" cy="150" r="86"/><circle cx="170" cy="150" r="130"/></g>
+        <g data-s="1" stroke="#7fcfae" stroke-width="1.5"><path id="rm-a" d="M170 150 L170 65"/><path d="M170 150 L251 124"/><path d="M170 150 L220 219"/><path d="M170 150 L120 219"/><path d="M170 150 L89 124"/></g>
+        <g data-s="2" stroke="#e6f5c8" stroke-width="1.2" stroke-dasharray="3 3"><path id="rm-b" d="M170 65 L246 45"/><path d="M170 65 L94 45"/><path d="M251 124 L294 190"/><path d="M220 219 L170 280"/><path d="M89 124 L46 190"/></g>
+        <g data-s="2" fill="#e6f5c8"><circle cx="246" cy="45" r="7"/><circle cx="94" cy="45" r="7"/><circle cx="294" cy="190" r="7"/><circle cx="170" cy="278" r="7"/><circle cx="46" cy="190" r="7"/></g>
+        <g data-s="1" font-size="10.5" text-anchor="middle">
+          <circle cx="170" cy="65" r="23" fill="#0b5c4f" stroke="#7fcfae"/><text x="170" y="69">maigret</text>
+          <circle cx="251" cy="124" r="23" fill="#0b5c4f" stroke="#7fcfae"/><text x="251" y="128">holehe</text>
+          <circle cx="220" cy="219" r="23" fill="#0b5c4f" stroke="#7fcfae"/><text x="220" y="223">GHunt</text>
+          <circle cx="120" cy="219" r="23" fill="#0b5c4f" stroke="#7fcfae"/><text x="120" y="223">SearXNG</text>
+          <circle cx="89" cy="124" r="23" fill="#0b5c4f" stroke="#7fcfae"/><text x="89" y="128">breaches</text>
+        </g>
+        <g data-s="0"><circle cx="170" cy="150" r="36" fill="#e6f5c8"/><text x="170" y="147" text-anchor="middle" font-weight="700" font-size="12" style="fill:#00332c">seed</text><text x="170" y="162" text-anchor="middle" font-size="8" style="fill:#00332c">email·user·phone</text></g>
+        <g data-s="3" font-size="10" text-anchor="middle">
+          <rect x="226" y="22" width="40" height="17" rx="8" fill="#00463c" stroke="#7fcfae"/><text x="246" y="34">high</text>
+          <rect x="74" y="22" width="40" height="17" rx="8" fill="#00463c" stroke="#f2c14e"/><text x="94" y="34">med</text>
+          <rect x="274" y="204" width="40" height="17" rx="8" fill="#00463c" stroke="#7fcfae"/><text x="294" y="216">high</text>
+          <rect x="26" y="204" width="40" height="17" rx="8" fill="#00463c" stroke="#ff6f59"/><text x="46" y="216">low</text>
+        </g>
+        <g data-s="3"><rect x="336" y="22" width="208" height="40" rx="10" fill="#0b5c4f" stroke="#7fcfae"/><text x="440" y="47" text-anchor="middle" font-size="12">Ollama verifies account ownership</text></g>
+        <path id="rm-c" data-s="4" d="M200 150 C268 150 292 170 336 170" fill="none" stroke="#e6f5c8" stroke-width="2"/>
+        <g data-s="4">
+          <rect x="336" y="78" width="208" height="194" rx="12" fill="#e6f5c8"/>
+          <text x="352" y="104" font-weight="700" font-size="14" style="fill:#00332c">Unified profile</text>
+          <path d="M356 126 H524" stroke="#00463c" stroke-width="2"/>
+          <g fill="#00463c"><circle cx="370" cy="126" r="5"/><circle cx="420" cy="126" r="5"/><circle cx="462" cy="126" r="5"/><circle cx="510" cy="126" r="5"/></g>
+          <text x="352" y="150" font-size="11" style="fill:#36514a">timeline of linked accounts</text>
+          <g fill="#9cc6b6"><rect x="352" y="164" width="176" height="8" rx="4"/><rect x="352" y="180" width="140" height="8" rx="4"/><rect x="352" y="196" width="160" height="8" rx="4"/></g>
+          <rect x="352" y="220" width="176" height="36" rx="8" fill="#00463c"/>
+          <text x="440" y="243" text-anchor="middle" font-size="13" direction="rtl" font-weight="700">تقرير عربي</text>
+        </g>
+        <circle class="pk" data-p="rm-a" data-k="1" r="5" fill="#e6f5c8"/>
+        <circle class="pk" data-p="rm-b" data-k="2" r="4.5" fill="#ff6f59"/>
+        <circle class="pk" data-p="rm-c" data-k="4" r="5" fill="#e6f5c8"/>
+      </svg>
+      <div class="bar">
+        <button class="pp" type="button" aria-label="Pause">❚❚</button>
+        <div class="dots"></div>
+        <ol class="cap">
+          <li>An investigation starts from one seed: an email, a username or a phone number.</li>
+          <li>Ramthan queries many open sources and breach data at once: maigret, holehe, GHunt and a self-hosted SearXNG.</li>
+          <li>Every new account found becomes a lead, followed automatically up to two hops.</li>
+          <li>Each link gets a confidence level with its evidence, and a local LLM checks who really owns the account.</li>
+          <li>Everything merges into one profile with a timeline and an Arabic report.</li>
+        </ol>
+      </div>
+    </figure>
+  </article>
+
+  <article class="proj">
+    <div>
+      <div class="meta">University graduation project · Jun 2026</div>
+      <h3>AI-powered honeypot log analysis &amp; explainable threat intelligence</h3>
+      <p>Live internet attacks in, ATT&amp;CK-mapped intelligence reports out, with no data leaving the lab.</p>
+      <ul>
+        <li>Deployed a multi-service T-Pot honeypot running 20+ containers (Cowrie, Dionaea, Heralding, Suricata) on Ubuntu.</li>
+        <li>Automated a Python and PowerShell pipeline with Fluent Bit and SCP that pulls new logs every 8 hours to a Windows analyst machine.</li>
+        <li>A local LLM (Qwen3.5 9B via LM Studio) writes MITRE ATT&amp;CK-mapped reports in Markdown, Word and PDF, fully offline.</li>
+      </ul>
+      <div class="chips"><span>T-Pot</span><span>Cowrie</span><span>Suricata</span><span>Fluent Bit</span><span>Python</span><span>PowerShell</span><span>LM Studio</span></div>
+    </div>
+    <figure class="mx" data-n="5" aria-label="Animated walkthrough of the honeypot pipeline">
+      <svg viewBox="0 0 560 290" role="img">
+        <defs><marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7fcfae"/></marker></defs>
+        <g data-s="0"><rect x="14" y="86" width="104" height="128" rx="12" fill="none" stroke="#ff6f59" stroke-dasharray="5 4"/><text x="66" y="110" text-anchor="middle" font-weight="700" font-size="12.5" style="fill:#ffb3a6">Internet</text>
+          <g fill="#ff6f59"><circle cx="44" cy="140" r="7"/><circle cx="84" cy="150" r="7"/><circle cx="54" cy="184" r="7"/></g></g>
+        <path id="hp-a" data-s="0" d="M118 150 C132 150 132 132 146 132" fill="none" stroke="#ff6f59" stroke-width="2" stroke-dasharray="5 4"/>
+        <g data-s="0"><rect x="146" y="30" width="152" height="190" rx="12" fill="#0b5c4f" stroke="#7fcfae"/><text x="222" y="54" text-anchor="middle" font-weight="700" font-size="14">T-Pot honeypot</text><text x="222" y="71" text-anchor="middle" font-size="11" style="fill:#bfe3d3">Ubuntu · 20+ containers</text>
+          <g font-size="11.5" text-anchor="middle"><rect x="160" y="84" width="124" height="24" rx="6" fill="#00463c"/><text x="222" y="100">Cowrie</text><rect x="160" y="114" width="124" height="24" rx="6" fill="#00463c"/><text x="222" y="130">Dionaea</text><rect x="160" y="144" width="124" height="24" rx="6" fill="#00463c"/><text x="222" y="160">Heralding</text><rect x="160" y="174" width="124" height="24" rx="6" fill="#00463c"/><text x="222" y="190">Suricata</text></g></g>
+        <g data-s="1"><rect x="146" y="232" width="152" height="40" rx="10" fill="#e6f5c8"/><text x="222" y="257" text-anchor="middle" font-weight="700" font-size="12.5" style="fill:#00332c">Fluent Bit collects</text></g>
+        <path id="hp-b" data-s="2" d="M298 252 C330 252 326 76 352 72" fill="none" stroke="#7fcfae" stroke-width="2" marker-end="url(#m2)"/>
+        <text data-s="2" x="306" y="160" font-size="11" style="fill:#bfe3d3">SCP</text><text data-s="2" x="304" y="175" font-size="10.5" style="fill:#bfe3d3">every 8h</text>
+        <g data-s="2"><rect x="354" y="36" width="96" height="70" rx="10" fill="#0b5c4f" stroke="#7fcfae"/><text x="402" y="66" text-anchor="middle" font-weight="700" font-size="12.5">Windows</text><text x="402" y="84" text-anchor="middle" font-size="11" style="fill:#bfe3d3">analyst PC</text>
+          <rect x="458" y="44" width="88" height="54" rx="10" fill="#00463c"/><text x="502" y="66" text-anchor="middle" font-size="11">Python +</text><text x="502" y="82" text-anchor="middle" font-size="11">PowerShell</text></g>
+        <path id="hp-c" data-s="3" d="M402 106 V136" fill="none" stroke="#7fcfae" stroke-width="2" marker-end="url(#m2)"/>
+        <g data-s="3"><rect x="354" y="138" width="192" height="58" rx="10" fill="#e6f5c8"/><text x="450" y="162" text-anchor="middle" font-weight="700" font-size="13" style="fill:#00332c">Local LLM, offline</text><text x="450" y="181" text-anchor="middle" font-size="11" style="fill:#00332c">Qwen3.5 9B · LM Studio</text></g>
+        <path id="hp-d" data-s="4" d="M450 196 V222" fill="none" stroke="#7fcfae" stroke-width="2" marker-end="url(#m2)"/>
+        <g data-s="4" font-size="11.5" font-weight="700" text-anchor="middle"><rect x="360" y="226" width="56" height="48" rx="6" fill="#0b5c4f" stroke="#7fcfae"/><text x="388" y="255">MD</text><rect x="422" y="226" width="56" height="48" rx="6" fill="#0b5c4f" stroke="#7fcfae"/><text x="450" y="255">DOCX</text><rect x="484" y="226" width="56" height="48" rx="6" fill="#0b5c4f" stroke="#7fcfae"/><text x="512" y="255">PDF</text></g>
+        <circle class="pk" data-p="hp-a" data-k="0" r="6" fill="#ff6f59"/>
+        <circle class="pk" data-p="hp-b" data-k="2" r="5" fill="#e6f5c8"/>
+        <circle class="pk" data-p="hp-c" data-k="3" r="5" fill="#e6f5c8"/>
+        <circle class="pk" data-p="hp-d" data-k="4" r="5" fill="#e6f5c8"/>
+      </svg>
+      <div class="bar">
+        <button class="pp" type="button" aria-label="Pause">❚❚</button>
+        <div class="dots"></div>
+        <ol class="cap">
+          <li>Real attackers on the internet hit the T-Pot honeypot and its 20+ decoy services.</li>
+          <li>Fluent Bit gathers the logs from every container on the Ubuntu honeypot.</li>
+          <li>Every 8 hours a Python and PowerShell job pulls the new logs over SCP to the Windows analyst machine.</li>
+          <li>A locally hosted LLM reads the attacks with no internet connection at all.</li>
+          <li>It writes MITRE ATT&amp;CK-mapped threat intelligence reports in Markdown, Word and PDF.</li>
+        </ol>
+      </div>
+    </figure>
+  </article>
+
+  <article class="proj">
+    <div>
+      <div class="meta">Home lab · Team project · Dec 2026</div>
+      <h3>Agentigator: AI-agent DFIR case platform</h3>
+      <p>The analyst web platform for a lab where AI agents collect evidence over SSH from Windows endpoints in a simulated company.</p>
+      <ul>
+        <li>Built with FastAPI, Jinja2 and HTMX.</li>
+        <li>Case workflows: plan and scope approvals, evidence timeline, findings review, SHA-256 hashing and chain of custody, a full audit log, and PDF/Markdown report export.</li>
+        <li>A mock engine and automated pytest tests let the platform run end to end without the real agents.</li>
+      </ul>
+      <div class="chips"><span>FastAPI</span><span>Jinja2</span><span>HTMX</span><span>SSH</span><span>SHA-256</span><span>pytest</span></div>
+      <a class="gh" href="https://github.com/m7md6015/agentigator">View on GitHub</a>
+    </div>
+    <figure class="mx" data-n="5" aria-label="Animated walkthrough of the Agentigator case platform">
+      <svg viewBox="0 0 560 290" role="img">
+        <defs><marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7fcfae"/></marker></defs>
+        <g data-s="0"><rect x="14" y="22" width="178" height="150" rx="12" fill="#e6f5c8"/><rect x="14" y="22" width="178" height="26" rx="12" fill="#c9e6b0"/><g fill="#00463c"><circle cx="30" cy="35" r="4"/><circle cx="43" cy="35" r="4"/><circle cx="56" cy="35" r="4"/></g>
+          <text x="28" y="72" font-weight="700" font-size="14" style="fill:#00332c">Agentigator</text><text x="28" y="89" font-size="10.5" style="fill:#36514a">FastAPI · Jinja2 · HTMX</text>
+          <rect x="28" y="102" width="150" height="26" rx="6" fill="#00463c"/><text x="40" y="119" font-size="11.5">Plan approved</text><rect x="28" y="134" width="150" height="26" rx="6" fill="#00463c"/><text x="40" y="151" font-size="11.5">Scope approved</text></g>
+        <g data-s="1"><rect x="228" y="68" width="104" height="62" rx="31" fill="#0b5c4f" stroke="#7fcfae"/><text x="280" y="96" text-anchor="middle" font-weight="700" font-size="12.5">AI agents</text><text x="280" y="113" text-anchor="middle" font-size="10.5" style="fill:#bfe3d3">collect over SSH</text></g>
+        <path data-s="1" d="M192 99 H226" fill="none" stroke="#7fcfae" stroke-width="2" marker-end="url(#m3)"/>
+        <text data-s="0" x="452" y="16" text-anchor="middle" font-size="10.5" style="fill:#bfe3d3">simulated company</text>
+        <g data-s="0" font-size="11.5" text-anchor="middle"><rect x="380" y="24" width="144" height="40" rx="8" fill="#0b5c4f" stroke="#7fcfae"/><text x="452" y="48">Windows endpoint</text><rect x="380" y="78" width="144" height="40" rx="8" fill="#0b5c4f" stroke="#7fcfae"/><text x="452" y="102">Windows endpoint</text><rect x="380" y="132" width="144" height="40" rx="8" fill="#0b5c4f" stroke="#7fcfae"/><text x="452" y="156">Windows endpoint</text></g>
+        <path id="ag-a" data-s="1" d="M332 92 C356 92 356 44 380 44" fill="none" stroke="#7fcfae" stroke-width="2" stroke-dasharray="4 3"/>
+        <path id="ag-b" data-s="1" d="M380 152 C352 152 356 108 332 106" fill="none" stroke="#e6f5c8" stroke-width="2"/>
+        <path id="ag-c" data-s="2" d="M280 130 C280 170 120 170 110 210" fill="none" stroke="#e6f5c8" stroke-width="2" marker-end="url(#m3)"/>
+        <g data-s="2" font-size="10.5" text-anchor="middle"><rect x="40" y="214" width="96" height="30" rx="6" fill="#0b5c4f" stroke="#7fcfae"/><text x="88" y="233">SHA-256 ✓</text><rect x="148" y="214" width="96" height="30" rx="6" fill="#0b5c4f" stroke="#7fcfae"/><text x="196" y="233">SHA-256 ✓</text><rect x="256" y="214" width="96" height="30" rx="6" fill="#0b5c4f" stroke="#7fcfae"/><text x="304" y="233">SHA-256 ✓</text></g>
+        <text data-s="2" x="40" y="278" font-size="11" style="fill:#bfe3d3">chain of custody</text>
+        <g data-s="3"><path d="M40 254 H352" stroke="#e6f5c8" stroke-width="2"/><g fill="#e6f5c8"><circle cx="88" cy="254" r="4"/><circle cx="196" cy="254" r="4"/><circle cx="304" cy="254" r="4"/></g><text x="352" y="278" text-anchor="end" font-size="11" style="fill:#bfe3d3">evidence timeline · findings reviewed</text></g>
+        <path id="ag-d" data-s="4" d="M352 229 H392" fill="none" stroke="#e6f5c8" stroke-width="2" marker-end="url(#m3)"/>
+        <g data-s="4"><rect x="396" y="196" width="148" height="78" rx="10" fill="#e6f5c8"/><text x="470" y="222" text-anchor="middle" font-weight="700" font-size="13" style="fill:#00332c">Case report</text><text x="470" y="241" text-anchor="middle" font-size="11" style="fill:#00332c">PDF · Markdown</text><text x="470" y="259" text-anchor="middle" font-size="11" style="fill:#36514a">+ full audit log</text></g>
+        <circle class="pk" data-p="ag-a" data-k="1" r="5" fill="#7fcfae"/>
+        <circle class="pk" data-p="ag-b" data-k="1" r="5" fill="#e6f5c8"/>
+        <circle class="pk" data-p="ag-c" data-k="2" r="5" fill="#e6f5c8"/>
+        <circle class="pk" data-p="ag-d" data-k="4" r="5" fill="#e6f5c8"/>
+      </svg>
+      <div class="bar">
+        <button class="pp" type="button" aria-label="Pause">❚❚</button>
+        <div class="dots"></div>
+        <ol class="cap">
+          <li>The analyst opens a case, and its plan and scope are approved before anything is touched.</li>
+          <li>AI agents connect over SSH to the Windows endpoints in the simulated company and collect evidence.</li>
+          <li>Every item is hashed with SHA-256 and recorded in the chain of custody.</li>
+          <li>Evidence lands on a timeline and the analyst reviews each finding.</li>
+          <li>The case exports as a PDF or Markdown report, backed by a full audit log.</li>
+        </ol>
+      </div>
+    </figure>
+  </article>
+</div></section>
+
+<style>
+.exp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,32px);margin-top:36px}
+.job{background:rgba(0,66,55,.92);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,32px)}
+.job .when{color:var(--mint);font-weight:700;font-size:14.5px}
+.job h3{font-size:24px;margin:6px 0 4px}
+.job .org{color:var(--mut);font-size:15px}
+.job ul{margin:14px 0 0;padding-inline-start:18px}.job li{margin-bottom:7px}
+.track{margin-top:22px}
+.track h4{margin:0 0 10px;font-size:15px;color:var(--lime)}
+.ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:0;margin:0;list-style:none;counter-reset:p}
+.ph li{counter-increment:p;background:var(--pan2);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13.5px;line-height:1.35}
+.ph li::before{content:counter(p);display:block;font:700 13px "Inter Tight";color:var(--mint)}
+.ph li:last-child{background:var(--lime);color:#00332c;border-color:var(--lime)}.ph li:last-child::before{color:#00463c}
+.edu{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px}
+.edu strong{font:700 34px/1 "Inter Tight";color:var(--lime)}
+@media(max-width:900px){.exp{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.ph{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="experience"><div class="w">
+  <h2>Experience &amp; education</h2>
+  <div class="exp">
+    <div class="job">
+      <div class="when">Sep 2026 – Dec 2026</div>
+      <h3>Advanced Cybercrime and Digital Forensics Bootcamp</h3>
+      <div class="org">Tuwaiq Academy · Riyadh · Full-time, on-site</div>
+      <ul>
+        <li>Built a Wazuh SIEM lab with Windows and Ubuntu agents: IP blacklisting with CDB lists, VirusTotal integration, CVE detection and auditd monitoring, closing with the Court SOC final challenge.</li>
+        <li>Simulated a five-machine company where AI agents investigate SSH attacks from Kali and USB data exfiltration, and built the analyst platform (Agentigator).</li>
+      </ul>
+      <div class="track">
+        <h4>The 12 phases</h4>
+        <ol class="ph">
+          <li>Cybercrime law</li><li>Forensics fundamentals &amp; evidence handling</li><li>Computer forensics</li>
+          <li>Mobile forensics</li><li>Network forensics</li><li>Incident analysis &amp; response</li>
+          <li>Cyber threat intelligence</li><li>Malware analysis</li><li>Smart city forensics</li>
+          <li>Cryptocurrency forensics</li><li>AI-agent forensics</li><li>Graduation project: Ramthan</li>
+        </ol>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">Jun 2025 – Aug 2025</div>
+      <h3>Cybersecurity Intern — SOC, GRC &amp; OT Security Rotation</h3>
+      <div class="org">NEOM · NEOM Scholar Program</div>
+      <ul>
+        <li>Assisted the SOC team with security monitoring; triaged and closed 20+ security alerts.</li>
+        <li>Rotated through the SOC, GRC and OT security teams, gaining exposure to compliance, risk management and industrial control system (ICS) security.</li>
+      </ul>
+      <div class="chips"><span>SOC</span><span>GRC</span><span>OT / ICS</span><span>NIST CSF</span></div>
+    </div>
+    <div class="job edu">
+      <div>
+        <div class="when">Jun 2026</div>
+        <h3>Bachelor of Science in Cybersecurity</h3>
+        <div class="org">University of Prince Mugrin · Medina, Saudi Arabia</div>
+      </div>
+      <div><strong>3.22</strong> <span class="org">/ 4.0 GPA</span></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.hgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-top:36px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.hgrid article{background:rgba(0,57,47,.95);padding:clamp(18px,2.6vw,28px)}
+.hgrid h3{font-size:20px;margin-bottom:8px}
+.hgrid p{margin:0;color:var(--mut);font-size:15.5px}
+@media(max-width:900px){.hgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="hands-on"><div class="w">
+  <h2>Hands-on investigations</h2>
+  <p class="lead">Casework from the bootcamp, each closed with a written report.</p>
+  <div class="hgrid">
+    <article><h3>Network forensics</h3><p>Analyzed Emotet infection PCAPs in Wireshark, with follow-on Trickbot and Qakbot infections and spambot traffic, plus a TA551 (Shathak) IcedID infection. Reconstructed each infection chain and extracted the IOCs.</p><div class="chips"><span>Wireshark</span><span>PCAP</span><span>IOCs</span></div></article>
+    <article><h3>Cyber threat intelligence</h3><p>Deployed MISP, TheHive and Cortex in a team lab and produced threat reports on LockBit, LAPSUS$ and ALPHV/BlackCat activity against semiconductor companies, with TTPs mapped in ATT&amp;CK Navigator.</p><div class="chips"><span>MISP</span><span>TheHive</span><span>Cortex</span><span>ATT&amp;CK Navigator</span></div></article>
+    <article><h3>Malware analysis</h3><p>Static and dynamic analysis of malware samples, a full Agent Tesla analysis report and a malware CTF write-up, plus study of shellcode and evasion techniques.</p><div class="chips"><span>Static</span><span>Dynamic</span><span>Agent Tesla</span></div></article>
+    <article><h3>Computer forensics</h3><p>Investigated E01 disk images and Windows artifacts with FTK, Magnet AXIOM and Eric Zimmerman tools, and documented findings in case reports.</p><div class="chips"><span>FTK</span><span>AXIOM</span><span>Registry Explorer</span><span>EvtxECmd</span><span>LECmd</span><span>Timeline Explorer</span></div></article>
+    <article><h3>Incident analysis &amp; response</h3><p>Wazuh lab with CDB-list IP blacklisting, VirusTotal integration, vulnerability (CVE) detection and auditd monitoring.</p><div class="chips"><span>Wazuh</span><span>VirusTotal</span><span>auditd</span></div></article>
+    <article><h3>Cryptocurrency forensics</h3><p>Traced Bitcoin transactions across the blockchain and wrote a cryptocurrency investigation report.</p><div class="chips"><span>Bitcoin</span><span>Blockchain tracing</span></div></article>
+  </div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,32px) clamp(16px,3vw,40px);margin-top:36px}
+.sk h3{font-size:17px;color:var(--mint);font-family:Inter,sans-serif;font-weight:700}
+.sk .chips{margin-top:10px}
+@media(max-width:900px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="skills"><div class="w">
+  <h2>Skills &amp; tools</h2>
+  <div class="sk">
+    <div><h3>SIEM &amp; detection engineering</h3><div class="chips"><span>Wazuh rules &amp; decoders</span><span>CDB lists</span><span>FIM</span><span>Sysmon</span><span>auditd</span><span>Suricata</span><span>Alert triage</span><span>False-positive tuning</span></div></div>
+    <div><h3>Incident response &amp; forensics</h3><div class="chips"><span>Evidence acquisition</span><span>Chain of custody</span><span>Windows artifacts</span><span>FTK</span><span>Magnet AXIOM</span><span>Autopsy</span><span>Eric Zimmerman Tools</span><span>Crypto tracing</span></div></div>
+    <div><h3>Threat intelligence &amp; OSINT</h3><div class="chips"><span>MITRE ATT&amp;CK</span><span>MISP</span><span>TheHive</span><span>Cortex</span><span>VirusTotal</span><span>maigret</span><span>holehe</span><span>GHunt</span><span>SearXNG</span></div></div>
+    <div><h3>Network, malware &amp; VAPT</h3><div class="chips"><span>Wireshark</span><span>PCAP analysis</span><span>Nmap</span><span>Burp Suite</span><span>Static &amp; dynamic analysis</span></div></div>
+    <div><h3>Development &amp; AI</h3><div class="chips"><span>Python</span><span>PowerShell</span><span>Bash</span><span>JavaScript</span><span>Java</span><span>Flask</span><span>FastAPI</span><span>Docker</span><span>Git</span><span>Ollama</span><span>LM Studio</span></div></div>
+    <div><h3>GRC, platforms &amp; languages</h3><div class="chips"><span>NIST CSF</span><span>Risk management</span><span>ICS fundamentals</span><span>Windows</span><span>Ubuntu</span><span>Kali</span><span>VMware</span><span>Arabic (native)</span><span>English (advanced)</span></div></div>
+  </div>
+</div></section>
+
+<style>
+#contact .box{background:var(--lime);color:#00332c;border-radius:20px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+#contact h2{color:#00332c}
+#contact p{color:#36514a;margin:12px 0 0;max-width:46ch}
+.links{display:grid;gap:8px}
+.links a{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:52px;padding:0 18px;border-radius:12px;background:#00332c;color:var(--ink);text-decoration:none;font-weight:500}
+.links a b{color:var(--lime);font-weight:700}
+.links a span{overflow-wrap:anywhere;text-align:end;font-size:14.5px;color:var(--mut)}
+footer{padding-block:28px;color:var(--mut);font-size:14px}
+@media(max-width:820px){#contact .box{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact"><div class="w">
+  <div class="box">
+    <div>
+      <h2>Get in touch</h2>
+      <p>For collaboration, projects or a conversation about security engineering and forensics, email is the best way to reach me.</p>
+    </div>
+    <div class="links">
+      <a href="mailto:mohammdalsugir@gmail.com"><b>Email</b><span>mohammdalsugir@gmail.com</span></a>
+      <a href="https://www.linkedin.com/in/mohammed-alsugair-b64a97333"><b>LinkedIn</b><span>mohammed-alsugair-b64a97333</span></a>
+      <a href="https://github.com/m7md6015"><b>GitHub</b><span>m7md6015</span></a>
+    </div>
+  </div>
+</div>
+<footer><div class="w">Mohammed Saud Alsugair · Riyadh, Saudi Arabia · 2026</div></footer>
+</section>
+
+<script>
+{
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cv=document.getElementById('bg'),cx=cv.getContext('2d');
+let W=0,H=0,N=[],E=[],P=[],R=[],last=0,spawn=0;
+const rnd=s=>()=>(s=(s*16807)%2147483647)/2147483647;
+function build(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);
+  const r=rnd(11),n=Math.round(Math.min(42,Math.max(14,W*H/36000)));N=[];
+  for(let i=0;i<n;i++)N.push({x:r()*W,y:r()*H});
+  E=[];N.forEach((a,i)=>{N.map((b,j)=>[j,(a.x-b.x)**2+(a.y-b.y)**2]).filter(q=>q[0]!==i).sort((p,q)=>p[1]-q[1]).slice(0,2).forEach(([j])=>{if(!E.some(e=>e[0]===j&&e[1]===i))E.push([i,j])})});
+  P=[];R=[]}
+function draw(dt){
+  cx.clearRect(0,0,W,H);
+  cx.strokeStyle='rgba(127,207,174,.13)';cx.lineWidth=1;cx.beginPath();
+  E.forEach(([i,j])=>{cx.moveTo(N[i].x,N[i].y);cx.lineTo(N[j].x,N[j].y)});cx.stroke();
+  cx.fillStyle='rgba(230,245,200,.30)';N.forEach(n=>cx.fillRect(n.x-2.5,n.y-2.5,5,5));
+  if(rm)return;
+  spawn-=dt;if(spawn<0&&E.length){spawn=240;const e=E[Math.floor(Math.random()*E.length)],f=Math.random()<.5;P.push({a:f?e[0]:e[1],b:f?e[1]:e[0],p:0,bad:Math.random()<.14})}
+  P=P.filter(k=>{k.p+=dt/1900;const a=N[k.a],b=N[k.b];if(k.p>=1){if(k.bad)R.push({x:b.x,y:b.y,r:0});return false}
+    cx.fillStyle=k.bad?'rgba(255,111,89,.9)':'rgba(230,245,200,.6)';cx.beginPath();cx.arc(a.x+(b.x-a.x)*k.p,a.y+(b.y-a.y)*k.p,k.bad?2.8:1.8,0,7);cx.fill();return true});
+  R=R.filter(o=>{o.r+=dt*.03;const al=1-o.r/36;if(al<=0)return false;cx.strokeStyle='rgba(230,245,200,'+(al*.6)+')';cx.beginPath();cx.arc(o.x,o.y,o.r,0,7);cx.stroke();return true})}
+function loop(t){const dt=Math.min(50,last?t-last:16);last=t;draw(dt);requestAnimationFrame(loop)}
+build();addEventListener('resize',()=>{build();if(rm)draw(0)});
+if(rm)draw(0);else requestAnimationFrame(loop);
+
+const DUR=2800;
+document.querySelectorAll('.mx').forEach(f=>{
+  const n=+f.dataset.n,caps=[...f.querySelectorAll('.cap li')],els=[...f.querySelectorAll('[data-s]')],pks=[...f.querySelectorAll('.pk')],btn=f.querySelector('.pp'),dw=f.querySelector('.dots');
+  dw.innerHTML=caps.map((c,i)=>'<button type="button" aria-label="Step '+(i+1)+'"></button>').join('');
+  const dots=[...dw.children];
+  caps.forEach((c,i)=>{c.innerHTML='<b>Step '+(i+1)+' of '+n+'.</b> '+c.innerHTML});
+  let s=0,t0=0,play=!rm,vis=false,raf=0;
+  function show(k){s=k;els.forEach(e=>{const v=+e.dataset.s;e.classList.toggle('on',v<=k);e.classList.toggle('cur',v===k)});caps.forEach((c,i)=>c.hidden=i!==k);dots.forEach((d,i)=>d.setAttribute('aria-current',i===k));pks.forEach(c=>c.style.opacity=0)}
+  function tick(t){if(!t0)t0=t;const p=(t-t0)/DUR;
+    pks.forEach(c=>{if(+c.dataset.k!==s){c.style.opacity=0;return}const path=document.getElementById(c.dataset.p),q=Math.min(1,p*1.5),L=path.getTotalLength(),pt=path.getPointAtLength(L*q);c.setAttribute('cx',pt.x);c.setAttribute('cy',pt.y);c.style.opacity=q<1?1:0});
+    if(p>=1){show((s+1)%n);t0=t}
+    raf=play&&vis?requestAnimationFrame(tick):0}
+  function go(){if(play&&vis&&!raf){t0=0;raf=requestAnimationFrame(tick)}}
+  function setBtn(){btn.textContent=play?'❚❚':'▶';btn.setAttribute('aria-label',play?'Pause':'Play')}
+  btn.addEventListener('click',()=>{play=!play;setBtn();if(play)go();else{cancelAnimationFrame(raf);raf=0}});
+  dots.forEach((d,i)=>d.addEventListener('click',()=>{show(i);t0=0}));
+  if(rm){els.forEach(e=>e.classList.add('on'));caps.forEach((c,i)=>c.hidden=i!==n-1);dots.forEach((d,i)=>d.setAttribute('aria-current',i===n-1));s=n-1;play=false;setBtn();return}
+  show(0);setBtn();
+  const io=new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis)go();else{cancelAnimationFrame(raf);raf=0}},{threshold:.25});
+  io.observe(f);
+});
+}
+</script>
+</body>
+</html>
