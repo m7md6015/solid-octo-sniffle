@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>رمثان · Ramthan — Project Report</title>
+<meta name="description" content="Ramthan project report — Arabic and English.">
+<meta property="og:title" content="رمثان · Ramthan — Project Report">
+<meta property="og:image" content="cover.jpg">
+<meta name="theme-color" content="#010101">
+<style>
+@font-face{font-family:Plex;font-weight:600;src:url(plex-semibold.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#010101;color:#e9ece9}
+body{font-family:Plex,system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;display:flex;align-items:center;justify-content:center;min-height:100svh}
+.hero{position:relative;width:100%;max-width:1376px;aspect-ratio:1376/768}
+.hero img{display:block;width:100%;height:100%;object-fit:cover}
+.choices{position:absolute;left:0;right:0;bottom:7%;display:flex;justify-content:center;gap:14px;padding:0 20px}
+.choices a{min-width:170px;padding:13px 26px;border-radius:999px;text-align:center;text-decoration:none;font-weight:600;font-size:16px;color:#fff;
+  background:rgba(255,255,255,.04);border:1px solid rgba(79,227,154,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  transition:background .2s,border-color .2s,box-shadow .2s}
+.choices a:hover,.choices a:focus-visible{background:rgba(25,180,106,.16);border-color:#4fe39a;box-shadow:0 0 24px rgba(25,180,106,.35);outline:none}
+.choices a.en{border-color:rgba(155,111,208,.55)}
+.choices a.en:hover,.choices a.en:focus-visible{background:rgba(107,63,160,.2);border-color:#9b6fd0;box-shadow:0 0 24px rgba(107,63,160,.4)}
+.choices small{display:block;font-size:12px;font-weight:600;color:#9aa39e;margin-top:2px}
+@media (max-width:760px){
+  body{flex-direction:column;justify-content:center}
+  .hero{aspect-ratio:auto;padding-bottom:max(28px,env(safe-area-inset-bottom))}
+  .hero img{height:64svh;object-position:53% 100%}
+  .choices{position:static;flex-direction:column;align-items:center;gap:12px;margin-top:8px}
+  .choices a{width:min(300px,100%)}
+}
+</style>
+</head>
+<body>
+<main class="hero">
+  <img src="cover.jpg" alt="رمثان · Ramthan">
+  <nav class="choices" aria-label="اختر اللغة / Choose language">
+    <a class="ar" href="Ramthan_Report_AR.pdf" lang="ar">العربية<small>التقرير بالعربي</small></a>
+    <a class="en" href="Ramthan_Report_EN.pdf" lang="en" dir="ltr">English<small>Report in English</small></a>
+  </nav>
+</main>
+</body>
+</html>
